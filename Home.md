@@ -8,6 +8,7 @@ https://www.figma.com/file/PClaDXESN7eqYA2bBLqCMp/%D0%92%D0%B5%D0%B1-%D0%BF%D1%8
 3) Фич-лист https://docs.google.com/spreadsheets/d/1fUvIB5JpBegPF2svDmrcPNsr_Xak0SRe1pHbTmHBy0g/edit?usp=sharing
 
 4) ТЗ от ПМ https://docs.google.com/spreadsheets/d/1SKXRXHDbmRV3UmBZmVvE8poV6LQH72ylqQO99ZGtmDY/edit#gid=174113004
+https://docs.google.com/spreadsheets/d/1YXo1ESqDcEi_Yb1uGO-l7LhnaRJI5YW0KDmBegbHaPM/edit#gid=901995721
 
 
 
