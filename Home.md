@@ -1,5 +1,6 @@
 Welcome to the kinderguide-frontend wiki!
 Бэкенд https://kinder.acceleratorpracticum.ru/
+
 Редок https://kinder.acceleratorpracticum.ru/redoc/#tag/SCHOOLS/operation/%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%88%D0%BA%D0%BE%D0%BB%D1%8B%20%D0%BF%D0%BE%20id
 
 1) Список компонентов https://docs.google.com/spreadsheets/d/12ywnBKLVMPoX0OSi7lQoZ4Ex7KNnh4uwH99rqeQr9i4/edit#gid=0
